@@ -24,7 +24,7 @@ to fill in.
 /plugin install linear-dev-workflow@claude-toolkit
 ```
 
-### From git (after you push this repo)
+### From git
 
 ```text
 /plugin marketplace add <github-owner>/<repo-name>
