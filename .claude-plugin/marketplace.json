@@ -1,0 +1,23 @@
+{
+  "name": "claude-toolkit",
+  "owner": {
+    "name": "diane",
+    "email": "dianeruochenl@gmail.com"
+  },
+  "metadata": {
+    "description": "Design-system and linear-dev-workflow plugins for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "design-system",
+      "source": "./design-system",
+      "description": "Design-system token engineering: greenfield bootstrap, source sync, audit, typography scale, token migration, component extraction, guardrails, and governance. 1 agent + 8 skills. Stack-agnostic via placeholders (see STACK-ADAPTER.md)."
+    },
+    {
+      "name": "linear-dev-workflow",
+      "source": "./linear-dev-workflow",
+      "description": "Issue-driven dev workflow: architect planning, TDD, issue triage/fix, PRD + issue generation, a Linear setup wizard, and model routing. 1 agent + 7 skills + 1 command. Built for Linear CLI + MCP (see PORTING.md to adapt)."
+    }
+  ]
+}

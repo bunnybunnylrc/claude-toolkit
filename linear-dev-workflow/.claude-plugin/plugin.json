@@ -1,0 +1,9 @@
+{
+  "name": "linear-dev-workflow",
+  "version": "0.1.0",
+  "description": "Issue-driven development workflow: architect agent, TDD workflow, issue triage/fix/PRD/issue-breakdown skills, the bundled linear CLI, a linear-setup wizard (CLI + MCP), and a model-routing command. Built for Linear — see PORTING.md to adapt to another tracker.",
+  "author": {
+    "name": "diane",
+    "email": "dianeruochenl@gmail.com"
+  }
+}

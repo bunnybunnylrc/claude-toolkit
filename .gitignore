@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs / scratch
+*.log
+.tmp/
+
+# Local secrets — never commit (Linear key lives in ~/.claude/settings.json)
+**/settings.local.json
+.env

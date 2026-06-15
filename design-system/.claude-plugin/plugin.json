@@ -1,0 +1,9 @@
+{
+  "name": "design-system",
+  "version": "0.1.0",
+  "description": "Design-system token specialist agent plus 8 skills: bootstrap a token layer on greenfield projects, extract hardcoded UI values into semantic tokens, flatten typography scales, migrate feature code onto the design system, and guard against regression. Stack-agnostic via placeholders — see STACK-ADAPTER.md.",
+  "author": {
+    "name": "diane",
+    "email": "dianeruochenl@gmail.com"
+  }
+}
